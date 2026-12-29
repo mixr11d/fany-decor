@@ -1,0 +1,13 @@
+{
+  "name": "fany-decor-jeddah",
+  "version": "1.0.0",
+  "description": "فني ديكورات جدة لتنفيذ الدهانات والديكورات والترميم في جدة",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js",
+    "clean": "node -e \"const fs=require('fs');if(fs.existsSync('dist'))fs.rmSync('dist',{recursive:true,force:true});\""
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
